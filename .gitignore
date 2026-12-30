@@ -1,0 +1,25 @@
+# extracted payloads and tool binaries (never commit)
+artifacts/
+*.bin
+*.dmg
+*.img4
+*.im4p
+*.im4m
+*.shsh2
+*.ipsw
+
+# device plist backups made by apply_setup_bypass.sh
+backups/
+
+# local copies of image4 / blobs
+image4/
+blobs/
+
+# python
+__pycache__/
+*.pyc
+
+# editors / OS
+*.swp
+*~
+.DS_Store
